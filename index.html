@@ -33,16 +33,26 @@ html, body {
 }
 
 body {
-    background: linear-gradient(
-        -45deg,
-        #05051f,
-        #10105c,
-        #330044,
-        #08082e,
-        #5c001a
-    );
-    background-size: 400% 400%;
-    background-attachment: fixed;
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    -45deg,
+    #05051F,
+    #10105C,
+    #330044,
+    #08082E,
+    #5C0018
+  );
+  background-size: 400% 400%;
 }
 
 
