@@ -44,6 +44,29 @@ body {
     background-size: 400% 400%;
     background-attachment: fixed;
 }
+    /* STATIONARY BACKGROUND FIX */
+body {
+    background: transparent;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+    background: linear-gradient(
+        -45deg,
+        #05051f,
+        #10105c,
+        #330044,
+        #08082e,
+        #5c001a
+    );
+    background-size: 400% 400%;
+}
 
 @keyframes powerBackground {
     0% {
